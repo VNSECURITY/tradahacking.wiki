@@ -1,0 +1,1 @@
+© 2014 [Oleh Zasadnyy](https://plus.google.com/+OlehZasadnyy/about), [Vitaliy Zasadnyy](http://zasadnyy.com) · [GDG Lviv](http://lviv.gdg.org.ua/)
