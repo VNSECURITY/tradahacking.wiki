@@ -73,12 +73,12 @@ Or
 minify_css.bat D:\development\web\devfest-14\styles
 ```
 
-Also you can generate `.min` files only of **style.css** and **scripts.js**
+Also you can generate `.min` files only of **main.css** and **scripts.js**
 
 ```
-minify_style_css_js
+minify_main_css.bat
 ```
 
 ```
-minify_scripts_js
+minify_scripts_js.bat
 ```
