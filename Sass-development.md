@@ -137,7 +137,7 @@ Zeppelin uses only part of bootstrap library. To include another modules edit `\
 All available modules you can find in `_bootstrap.scss` or [bootstrap-sass documentation](https://github.com/twbs/bootstrap-sass)
 
 #### Animate.css
-To change included animations and another properties for [Animate.css](https://github.com/daneden/animate.css)  edit `_settings.scss` from `\_sass\vendor\helpers\` folder.
+To change included animations and another properties for [Animate.css](https://github.com/daneden/animate.css)  edit `\_sass\vendor\helpers\_settings.scss` file.
 ```
 /////////////////////////////////////////////////////////
 // Animation Default Settings                          //
