@@ -95,7 +95,9 @@ All parts that will be compiled into `.css` file described in `\_sass\main.scss`
 @import "partials/ribbon";
 @import "partials/modal";
 ```
-***Note:*** You can safely exclude some file under `// Sections` if you don't need them. Basically their names correspond to the names of `_includes` files. 
+***Note:*** You can safely exclude some parts under `// Sections` if you don't need them. Basically their names correspond to the names of `_includes` files. 
+
+### Configuration of third-party libraries
 
 #### Bootstrap
 Zeppelin uses only part of bootstrap library. To include another modules edit `\_sass\vendor\_bootstrap-custom.scss`. 
