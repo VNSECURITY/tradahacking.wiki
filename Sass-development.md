@@ -45,14 +45,14 @@ css_dir = "../css"
 sass_dir = "./" 
 images_dir = "../img" 
 javascripts_dir = "../js" 
-output_style = :expanded
+output_style = :compressed
 relative_assets = true 
 line_comments = false
 sourcemap = true
 ```
 
 This configuration will produce `main.css`, `main.min.css` and `main.css.map` - source map for it.
-All available configurations available in [official documentation](http://compass-style.org/help/tutorials/configuration-reference/)
+All available configurations described in [official documentation](http://compass-style.org/help/tutorials/configuration-reference/)
 
 ## Parts configuration
 All parts that will be compiled into `.css` file described in `\_sass\main.scss` file.
