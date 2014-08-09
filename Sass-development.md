@@ -54,8 +54,51 @@ sourcemap = true
 This configuration will produce `main.css`, `main.min.css` and `main.css.map` - source map for it.
 All available configurations available in [official documentation](http://compass-style.org/help/tutorials/configuration-reference/)
 
-### Bootstrap
-Zeppelin uses only part of bootstrap library. To include another modules edit `_bootstrap-custom.scss` from `\_sass\vendor\` folder. 
+## Parts configuration
+All parts that will be compiled into `.css` file described in `\_sass\main.scss` file.
+```
+// Modules and Variables
+@import "partials/base";
+
+// Third-party
+@import "vendor/bootstrap-custom";
+@import "vendor/animate";
+@import "vendor/waves";
+
+// Partialsas
+@import "partials/global";
+@import "partials/buttons";
+@import "partials/helper";
+@import "partials/sprites";
+@import "partials/navigation";
+
+// Sections
+@import "partials/hero";
+@import "partials/top-section";
+@import "partials/about";
+@import "partials/statistic";
+@import "partials/latest-news";
+@import "partials/rockstar-speakers";
+@import "partials/buy-tickets";
+@import "partials/location-map";
+@import "partials/venue";
+@import "partials/twitter-feed";
+@import "partials/partners";
+@import "partials/subscribe";
+@import "partials/footer";
+@import "partials/blog";
+@import "partials/find-way";
+@import "partials/direction-details";
+@import "partials/team";
+@import "partials/zoe-effect";
+@import "partials/lily-effect";
+@import "partials/ribbon";
+@import "partials/modal";
+```
+***Note:*** You can safely exclude some file under `// Sections` if you don't need them. Basically their names correspond to the names of `_includes` files. 
+
+#### Bootstrap
+Zeppelin uses only part of bootstrap library. To include another modules edit `\_sass\vendor\_bootstrap-custom.scss`. 
 ```
 // Core variables and mixins
 @import "bootstrap/variables";
@@ -91,7 +134,7 @@ Zeppelin uses only part of bootstrap library. To include another modules edit `_
 
 All available modules you can find in `_bootstrap.scss` or [bootstrap-sass documentation](https://github.com/twbs/bootstrap-sass)
 
-### Animate.css
+#### Animate.css
 To change included animations and another properties for [Animate.css](https://github.com/daneden/animate.css)  edit `_settings.scss` from `\_sass\vendor\helpers\` folder.
 ```
 /////////////////////////////////////////////////////////
@@ -225,7 +268,7 @@ $use-wobble				:	false !default;
 // Special
 $use-hinge				:	false !default;
 $use-rollIn				: 	false !default;
-$use-rollOut 			        :	false !default;
+$use-rollOut 			:	false !default;
 ```
 
 Detailed information you can find in [animate-sass documentation](https://github.com/tgdev/animate-sass)
