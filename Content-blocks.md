@@ -40,15 +40,93 @@ For instance here is how `index.html` looks like:
 * `hero.html` - welcome header with typeout text and event date
 * `latest-news.html` - latest two news from blog
 * `location-map.html` - map with event location and basic information in block
-* `organizers.html` - logos of organizations or communities involved into organization rendered from `/data/organizers.yml`
-* `partners.html` - logos of partners or sponsors rendered from `/data/partners.yml`
+* `partners.html` - logos of organizers, partners or sponsors rendered from `/data/organizers.yml` and `/data/partners.yml`
 * `post.html` - post template for blog
-* `rockstar-speakers.html` - all speakers marked as rockstars from `/data/speakers.yml`. **Note**, only 4 of rockstar speakers are selected to be displayed on each page refresh 
+* `rockstar-speakers.html` - random _n_ speakers marked as rockstars from `/data/speakers.yml`
+* `schedule.html` - schedule rendered from `/data/schedule.yml`
+* `schedule-modals.html` - modal windows with information about sessions rendered from `/data/sessins.yml` and `/data/speakers.yml`
 * `speaker-list.html` - list of speakers **with** session details (lily-effect)
 * `speaker-list-2.html` - list of speakers **without** session details (zoe-effect)
+* `speaker-modals.html` - modal windows with information about speakers rendered from `/data/speakers.yml`and `/data/sessins.yml`
 * `statistic.html` - basic information about your event in numbers
 * `subscribe.html` - subscribe form
 * `team.html` - info about team members rendered from `/data/team.yml`
 * `top-header` - top part of page with title of page (there included `navigation.html`)
 * `twitter-feed.html` - showing tweets parsed from remote `.json`
 * `venue.html` - information about event place
+
+### Schedule Block
+Schedule is rendered from `/data/schedule.yml`, `/data/sessins.yml` and `/data/speakers.yml` files. 
+Example of `/data/schedule.yml`
+```
+- 
+  date: "2014-10-24"
+  dateReadable: "October 24"
+  tracks: 
+    - {title: "Android", color: "#90be4e"}
+    - {title: "Web & Cloud", color: "#03a9f4"}
+    - {title: "Community", color: "#e91e63"}
+  timeslots:
+    - {
+    	startTime: "10:00",
+    	endTime: "10:45",
+    	sessionIds: [002, 003, 004]
+    }
+    - {
+        startTime: "11:00",
+        endTime: "11:45",
+        sessionIds: [003, 404, 004]
+    }
+    - {
+    	startTime: "12:00",
+    	endTime: "11:45",
+    	sessionIds: [307]
+    }
+- 
+  date: "2014-10-25"
+  dateReadable: "October 25"
+  tracks: 
+    - {title: "Android", color: "#90be4e"}
+    - {title: "Web & Cloud", color: "#03a9f4"}
+  timeslots: 
+    - {
+    	startTime: "10:00",
+    	endTime: "10:45",
+    	sessionIds: [404, 002]
+    }
+    - {
+    	startTime: "11:00",
+    	endTime: "11:45",
+    	sessionIds: [002, 003]
+    }
+    - {
+        startTime: "13:00",
+        endTime: "13:45",
+        sessionIds: [003]
+    }
+    - {
+    	startTime: "14:00",
+    	endTime: "15:00",
+    	sessionIds: [503]
+    }
+```
+There are two days. First one has 3 tracks: "Android", "Web & Cloud" and "Community" each of them has own color for better recognition.
+
+In every _timeslots_ you write _startTime_, _endTime_ and _sessionIds_ which are taken from `/data/sessins.yml` file. **Note:** order is important and corresponds to each track.
+
+To insert blank slot write **404**  in correspond track of _sessionIds_.
+
+For creating service slots like 'Coffe break' or 'Lunch Break' simply add them into `/data/sessins.yml`
+```
+-
+  id: 307
+  title: "Coffee Break"
+  place: "Hall"
+  service: true
+-
+  id: 503
+  title: "Lunch Break"
+  place: "Dining room"
+  service: true
+```
+**Note:** `service: true` is required!
