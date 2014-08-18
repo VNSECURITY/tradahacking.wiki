@@ -19,9 +19,13 @@ And for prefixing css3 properties use [Autoprefixer](https://github.com/ai/autop
 	gem install autoprefixer-rails
 ```
 
-To watch changes in `.sass` files and compile it to the `.css` on a fly, run this command from `\_sass\` folder
+To watch changes in `.sass` files and compile it to the `.min.css` on a fly, run this command from `\_sass\` folder
 ```bash
-	compass watch
+	compass watch -c config.rb -e production
+```
+To compile `.sass` files into uncompressed `.css` file use command
+```bash
+	compass watch -c config.rb -e development
 ```
 
 ## Configuration
@@ -31,6 +35,8 @@ You can find `config.rb` in `\_sass\` folder.
 require 'sass-media_query_combiner'
 // Plugin for prefixing css3 properties
 require 'autoprefixer-rails'
+// Removes all comments completely
+require "./remove-all-comments-monkey-patch"
 
 // Autoprefixer options
 on_stylesheet_saved do |file|
@@ -45,13 +51,35 @@ css_dir = "../css"
 sass_dir = "./" 
 images_dir = "../img" 
 javascripts_dir = "../js" 
-output_style = :compressed
-relative_assets = true 
-line_comments = false
-sourcemap = true
-```
 
-This configuration will produce `main.css`, `main.min.css` and `main.css.map` - source map for it.
+if environment == :development
+    line_comments = true
+	relative_assets = true 
+    output_style = :expanded
+end
+
+if environment == :production
+    line_comments = false
+	relative_assets = true 
+    output_style = :compressed
+
+    require 'fileutils'
+        on_stylesheet_saved do |file|
+            if File.exists?(file)
+            filename = File.basename(file, File.extname(file))
+            File.rename(file, "../css" + "/" + filename + ".min" + File.extname(file))
+        end
+    end
+end 
+
+# Remove multiline comments - monkey patch
+class Sass::Tree::Visitors::Perform < Sass::Tree::Visitors::Base
+  # Removes all comments completely
+  def visit_comment(node)
+    return []
+  end
+end
+```
 All available configurations described in [official documentation](http://compass-style.org/help/tutorials/configuration-reference/)
 
 ## Parts configuration
@@ -94,6 +122,7 @@ All parts that will be compiled into `.css` file described in `\_sass\main.scss`
 @import "partials/lily-effect";
 @import "partials/ribbon";
 @import "partials/modal";
+@import "partials/schedule";
 ```
 ***Note:*** You can safely exclude some parts under `// Sections` if you don't need them. Basically their names correspond to the names of `_includes` files. 
 
