@@ -3,6 +3,7 @@ We highly recommend to read [Jekyll documentation](http://jekyllrb.com/docs/home
 ### Documentation sections
 * [Initial setup in `_config.yml`](https://github.com/gdg-x/zeppelin/wiki/Initial-setup-in-_config.yml)
 * [Content blocks](https://github.com/gdg-x/zeppelin/wiki/Content-blocks)
+* [Images in project](https://github.com/gdg-x/zeppelin/wiki/Images-in-project)
 * [Sass development ](https://github.com/gdg-x/zeppelin/wiki/Sass-development)
 * [Resource optimizations](https://github.com/gdg-x/zeppelin/wiki/Resources-optimizations)
 
