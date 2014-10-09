@@ -1,4 +1,5 @@
 ### For now resources optimization scripts works only on Windows
+But for Mac OS users available amazing tool - [imageoptim](https://imageoptim.com/). Thanks [@raphaelsavina](https://github.com/raphaelsavina) for link.
 
 
 #### Images
