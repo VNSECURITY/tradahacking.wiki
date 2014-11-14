@@ -1,10 +1,5 @@
 ## Environment
-Install Sass. Ruby uses Gems to manage its various packages of code like Sass. In your open terminal window type:
-```bash
-	gem install sass
-```
-
-Also you need to install the latest version of [Compass](http://compass-style.org/) with command
+Install the latest version of [Compass](http://compass-style.org/). Ruby uses Gems to manage its various packages of code like Sass. In your open terminal window type:
 ```bash
 	gem install compass --pre
 ```
@@ -19,14 +14,8 @@ And for prefixing css3 properties use [Autoprefixer](https://github.com/ai/autop
 	gem install autoprefixer-rails
 ```
 
-To watch changes in `.sass` files and compile it to the `.min.css` on a fly, run this command from `\_sass\` folder
-```bash
-	compass watch -c config.rb -e production
-```
-To compile `.sass` files into uncompressed `.css` file use command
-```bash
-	compass watch -c config.rb -e development
-```
+To watch changes of `.sass` files and compile it to the `.css` on a fly change property `safe: true` to `safe: false` in `_config.yml`.
+**Note: It works only on local machine, because GitHub runs Jekyll in `--save` [mode](safe: false)**
 
 ## Configuration
 You can find `config.rb` in `\_sass\` folder. 
@@ -47,34 +36,18 @@ on_stylesheet_saved do |file|
 end
 
 http_path = "/" 
-css_dir = "../css" 
 sass_dir = "./" 
+css_dir = "../css" 
 images_dir = "../img" 
 javascripts_dir = "../js" 
 
-if environment == :development
-    line_comments = true
-	relative_assets = true 
-    output_style = :expanded
-end
-
-if environment == :production
-    line_comments = false
-	relative_assets = true 
-    output_style = :compressed
-
-    require 'fileutils'
-        on_stylesheet_saved do |file|
-            if File.exists?(file)
-            filename = File.basename(file, File.extname(file))
-            File.rename(file, "../css" + "/" + filename + ".min" + File.extname(file))
-        end
-    end
-end 
+line_comments = false
+relative_assets = true 
+output_style = :compressed
 
 # Remove multiline comments - monkey patch
 class Sass::Tree::Visitors::Perform < Sass::Tree::Visitors::Base
-  # Removes all comments completely
+#   # Removes all comments completely
   def visit_comment(node)
     return []
   end
