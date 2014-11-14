@@ -14,6 +14,8 @@ And for prefixing css3 properties use [Autoprefixer](https://github.com/ai/autop
 	gem install autoprefixer-rails
 ```
 
+**Note:** Also you need to install [Node.js](http://nodejs.org/download/)
+
 To watch changes of `.sass` files and compile it to the `.css` on a fly change property `safe: true` to `safe: false` in `_config.yml`.
 **Note: It works only on local machine, because GitHub runs Jekyll in `--save` [mode](https://help.github.com/articles/using-jekyll-with-pages/#configuration-overrides)**
 
