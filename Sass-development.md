@@ -1,19 +1,14 @@
 ## Environment
-Install the latest version of [Compass](http://compass-style.org/). Ruby uses Gems to manage its various packages of code like Sass. In your open terminal window type:
+Check if you have [all requirements for local environment](http://jekyllrb.com/docs/installation/).
+To install all development dependencies install [Bundler](http://bundler.io/).
 ```bash
-	gem install compass --pre
-```
+  	gem install bundler
+``` 
+and run next command from root folder:
 
-Then for combining media queries you can use [Sass::MediaQueryCombiner](https://github.com/aaronjensen/sass-media_query_combiner) plugin. Install with command
 ```bash
-	gem install sass-media_query_combiner
+	bundle install
 ```
-
-And for prefixing css3 properties use [Autoprefixer](https://github.com/ai/autoprefixer)
-```bash
-	gem install autoprefixer-rails
-```
-
 **Note:** Also you need to install [Node.js](http://nodejs.org/download/)
 
 To watch changes of `.sass` files and compile it to the `.css` on a fly change property `safe: true` to `safe: false` in `_config.yml`.
