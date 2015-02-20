@@ -44,10 +44,10 @@ For instance here is how `index.html` looks like:
 * `post.html` - post template for blog
 * `rockstar-speakers.html` - random _n_ speakers marked as rockstars from `/data/speakers.yml`
 * `schedule.html` - schedule rendered from `/data/schedule.yml`
-* `schedule-modals.html` - modal windows with information about sessions rendered from `/data/sessins.yml` and `/data/speakers.yml`
+* `schedule-modals.html` - modal windows with information about sessions rendered from `/data/sessions.yml` and `/data/speakers.yml`
 * `speaker-list.html` - list of speakers **with** session details (lily-effect)
 * `speaker-list-2.html` - list of speakers **without** session details (zoe-effect)
-* `speaker-modals.html` - modal windows with information about speakers rendered from `/data/speakers.yml`and `/data/sessins.yml`
+* `speaker-modals.html` - modal windows with information about speakers rendered from `/data/speakers.yml`and `/data/sessions.yml`
 * `statistic.html` - basic information about your event in numbers
 * `subscribe.html` - subscribe form
 * `team.html` - info about team members rendered from `/data/team.yml`
@@ -56,7 +56,7 @@ For instance here is how `index.html` looks like:
 * `venue.html` - information about event place
 
 ### Schedule Block
-Schedule is rendered from `/data/schedule.yml`, `/data/sessins.yml` and `/data/speakers.yml` files. 
+Schedule is rendered from `/data/schedule.yml`, `/data/sessions.yml` and `/data/speakers.yml` files. 
 Example of `/data/schedule.yml`
 ```
 - 
@@ -112,11 +112,11 @@ Example of `/data/schedule.yml`
 ```
 There are two days. First one has 3 tracks: "Android", "Web & Cloud" and "Community" each of them has own color for better recognition.
 
-In every _timeslots_ you write _startTime_, _endTime_ and _sessionIds_ which are taken from `/data/sessins.yml` file. **Note:** order is important and corresponds to each track.
+In every _timeslots_ you write _startTime_, _endTime_ and _sessionIds_ which are taken from `/data/sessions.yml` file. **Note:** order is important and corresponds to each track.
 
 To insert blank slot write **404**  in correspond track of _sessionIds_.
 
-For creating service slots like 'Coffe break' or 'Lunch Break' simply add them into `/data/sessins.yml`
+For creating service slots like 'Coffe break' or 'Lunch Break' simply add them into `/data/sessions.yml`
 ```
 -
   id: 307
