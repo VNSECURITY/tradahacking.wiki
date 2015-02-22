@@ -51,30 +51,7 @@ It uses almost the same utilities for the mentioned ones for Windows.
 
 ### Minify CSS and JS
 
-#### 1. Optimize All
-You can optimize all `.css` and `.js` files in `/css/` and `/js/` folders  by running **minify_all.bat** (for Windows) and **minify_all.sh** (for Linux and MacOS) from `\automation\minifying\` folder
-
-```
-minify_all.bat
-```
-or
-```
-./minify_all.sh
-```
-
-Specify paths to `.css` and `.js` folders through parameters 
-
-For Windows:
-```
-minify_all.bat D:\development\web\zeppelin\styles D:\development\web\zeppelin\scripts
-```
-For Linux or MacOS:
-```
-./minify_all.sh ../../css ../../js
-```
-**Note!** path to css folder should be first
-
-#### 2. Optimize CSS and JS separately
+#### 1. Optimize CSS and JS separately
 You can also run the files separately **minify_css.bat (minify_css.sh)** or **minify_js.bat (minify_js.sh)**
 You can use some of them. 
 
@@ -91,7 +68,7 @@ For Linux or MacOS:
 
 **Note:** When the folder is not specified, the default css and js folders will be used. 
 
-#### 3. Only minify default CSS and JS files.
+#### 2. Only minify default CSS and JS files.
 Also you can generate `.min` files only of **main.css** and **scripts.js**
 
 ```
