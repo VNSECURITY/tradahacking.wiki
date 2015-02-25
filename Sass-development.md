@@ -14,6 +14,15 @@ and run next command from root folder:
 To watch changes of `.sass` files and compile it to the `.css` on a fly change property `safe: true` to `safe: false` in `_config.yml`.
 **Note: It works only on local machine, because GitHub runs Jekyll in `--save` [mode](https://help.github.com/articles/using-jekyll-with-pages/#configuration-overrides)**
 
+To watch changes in .sass files and compile it to the .min.css on a fly, run this command from \_sass\ folder
+```
+    compass watch -c config.rb -e production
+```
+To compile .sass files into uncompressed .css file use command
+```
+    compass watch -c config.rb -e development
+```
+
 ## Configuration
 You can find `config.rb` in `\_sass\` folder. 
 ```
