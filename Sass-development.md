@@ -69,7 +69,7 @@ All parts that will be compiled into `.css` file described in `\_sass\main.scss`
 @import "vendor/animate";
 @import "vendor/waves";
 
-// Partialsas
+// Partials
 @import "partials/global";
 @import "partials/buttons";
 @import "partials/helper";
