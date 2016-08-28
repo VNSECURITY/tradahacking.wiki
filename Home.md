@@ -1,3 +1,5 @@
+[Trada Notes](../Notes)
+
 We highly recommend to read [Jekyll documentation](http://jekyllrb.com/docs/home/) before website setup.
 
 ### Documentation sections
