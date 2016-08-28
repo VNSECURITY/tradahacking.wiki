@@ -18,7 +18,7 @@ To run local test site
 To create archive for each Trada event:
 
     # edit _config.yml, set
-    #    archive: false
+    #    archive: true
     # add event to _data/archives.yml   
     $ jekyll build -b /archives/01
     $ cp -rp _site/ archives/01
