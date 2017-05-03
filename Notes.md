@@ -1,5 +1,11 @@
 Quick Notes:
 
+Các bước cần làm cho 1 event mới:
+ * update cái site
+ * update cái hình socialImage đúng thông tin
+ * tạo ticket box
+ * tạo event FB rồi mới share link
+
 To install jekyll 3 to work with gh-pages
 
     $ sudo apt-get install rbenv
