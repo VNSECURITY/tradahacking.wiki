@@ -32,3 +32,5 @@ To create archive for each Trada event:
 To update facebook image, copy new image to img/seo/, edit _config.yml file and update socialImageSrcFacebook file name
 
     socialImageSrcFacebook: "/img/seo/sharing-facebook0.png"
+
+Ask facebook to re-scrape URL <https://developers.facebook.com/tools/debug/sharing/?q=trada.vnsecurity.net>
