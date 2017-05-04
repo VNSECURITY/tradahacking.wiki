@@ -1,0 +1,6 @@
+- [ ] Archive website cho lần tổ chức trước
+- [ ] Update website cho lần sắp tới.
+- [ ] Update hình socialImage cho đúng thông tin (thứ tự của sự kiện, địa điểm, etc.)
+- [ ] Tạo ticket box
+- [ ] Tạo event trên Facebook
+- [ ] Share link dụ khách
