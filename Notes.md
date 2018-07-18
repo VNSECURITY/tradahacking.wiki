@@ -23,10 +23,10 @@ To install jekyll 3 to work with gh-pages
     
 To run local test site
 
-    $ jekyll serve -H 192.168.122.133
+    $ jekyll serve -H IP
 
 #####
-### To create archive for each Trada event:
+### To create archive for a Trada event:
 
     # edit _config.yml, set
     #    archive: true
