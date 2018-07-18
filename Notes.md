@@ -21,7 +21,7 @@ To install jekyll 3 to work with gh-pages
     $ cd tradahacking
     $ bundle install
     
-To run local test site
+To run local test site (available at default address http://localhost:4000):
 
     $ jekyll serve -w
 
