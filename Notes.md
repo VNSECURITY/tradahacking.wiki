@@ -42,7 +42,9 @@ To run local test site
 
     socialImageSrcFacebook: "/img/seo/sharing-facebook0.png"
 
- * Ask facebook to re-scrape URL <https://developers.facebook.com/tools/debug/sharing/?q=event.tradahacking.vn>
+ * Dùng Facebook Sharing Debugger
+to re-scrape URL <https://developers.facebook.com/tools/debug/sharing/?q=event.tradahacking.vn>
+ * Trường hợp ảnh vẫn bị cache sau khi đã dùng Facebook Sharing Debugger thì đổi tên hình, update socialImageSrcFacebook trong _config.yml theo tên mới.
 
 #####
 ### Resources Optimizations
