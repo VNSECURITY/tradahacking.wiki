@@ -23,7 +23,7 @@ To install jekyll 3 to work with gh-pages
     
 To run local test site
 
-    $ jekyll serve -H IP
+    $ jekyll serve -w
 
 #####
 ### To create archive for a Trada event:
