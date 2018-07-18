@@ -1,11 +1,12 @@
 Quick Notes:
 
 Các bước cần làm cho 1 event mới:
- * update cái site
- * update cái hình socialImage đúng thông tin
- * tạo ticket box
- * tạo event FB rồi mới share link
+ * update cái site (edit _config.yml các thông tin event như id, eventDate, Location, Venue, ...) 
+ * update cái hình socialImage đúng thông tin (xem _config.yml và /img/seo/)
+ * tạo ticket box, update ticket URL trong _config.yml
+ * tạo event FB trong page, sau đó share link
 
+#####
 To install jekyll 3 to work with gh-pages
 
     $ sudo apt-get install rbenv
@@ -21,16 +22,21 @@ To run local test site
 
     $ jekyll serve -H 192.168.122.133
 
+#####
 To create archive for each Trada event:
 
     # edit _config.yml, set
     #    archive: true
-    # add event to _data/archives.yml   
-    $ jekyll build -b /archives/01
-    $ cp -rp _site/ archives/01
+    # add event to _data/archives.yml
+    # xx là số id của kỳ trà đá
+    $ jekyll build -b /archives/xx 
+    $ cp -rp _site/ archives/xx 
 
-To update facebook image, copy new image to img/seo/, edit _config.yml file and update socialImageSrcFacebook file name
+#####
+To update facebook image
+ * copy new image to img/seo/
+ * edit _config.yml file and update socialImageSrcFacebook file name
 
     socialImageSrcFacebook: "/img/seo/sharing-facebook0.png"
 
-Ask facebook to re-scrape URL <https://developers.facebook.com/tools/debug/sharing/?q=trada.vnsecurity.net>
+ * Ask facebook to re-scrape URL <https://developers.facebook.com/tools/debug/sharing/?q=event.tradahacking.vn>
