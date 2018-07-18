@@ -5,6 +5,7 @@ Các bước cần làm cho 1 event mới:
  * update cái hình socialImage đúng thông tin (xem _config.yml và /img/seo/)
  * tạo ticket box, update ticket URL trong _config.yml
  * tạo event FB trong page, sau đó share link
+ * Update thông tin bài trình bày, diễn giả, bio, ... trong các files .yml ở thư mục /_data/
 
 #####
 To install jekyll 3 to work with gh-pages
